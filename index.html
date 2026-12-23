@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="nb"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sæther Entreprenør – forhåndsvisning</title>
+<meta name="claude:search" content="Forhåndsvisning av et forslag til ny forside for et lokalt skog- og maskinentreprenørfirma, i grønne og bjørkehvite farger med et nattbilde av brøyting i toppen. Siden kan scrolles og vises som en vanlig nettside på mobil og PC. Et nettsidedesign, landingsside eller mockup.">
+<style>:root{--skjerm:100vh}@supports (height:100svh){:root{--skjerm:100svh}}html{scroll-behavior:smooth;scroll-padding-top:84px}body{margin:0}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=Inter:wght@400;500;600&amp;family=Cedarville+Cursive&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#ffffff}
+a{color:#2d6a2e}a:hover{color:#1f4a22}
+h1,h2,h3{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.01em}
+.topp{transition:background-color .25s ease,border-color .25s ease}.kort-knapp{transition:background-color .2s ease,color .2s ease}.kort-knapp:hover{background:#1f4a22;color:#ffffff!important}@media (hover:hover) and (min-width:761px){.nav-link:hover{text-decoration:underline!important;text-decoration-thickness:2px!important;text-underline-offset:6px}}@media (min-width:968px){#kontakt .skjema-kol{margin-top:calc(clamp(44px, 5vw, 68px) * 1.04 + 24px)}}
+.topp .site-header{transition:padding .25s ease}
+.topp .logo{transition:height .25s ease}
+.topp.fast{position:fixed!important;animation:topp-inn .3s ease-out;background:#ffffff!important;border-bottom-color:#dde2d6!important;box-shadow:0 1px 0 rgba(30,37,32,.04)}
+.topp.fast .site-header{padding-top:12px!important;padding-bottom:12px!important}
+.topp.fast .logo{height:58px!important}
+.topp.fast .logo-lys{display:none!important}
+.topp.fast .logo-mork{display:block!important}
+.topp.fast .nav-link,.topp.fast .nav-phone{color:#1e2520!important}
+.topp.fast .nav-phone{color:#1f4a22!important;border-color:#1f4a22!important}.topp.fast .nav-phone svg{stroke:#1f4a22}
+.topp.fast .nav-toggle{color:#1e2520!important}
+.hero-cta{transition:background-color .2s ease,color .2s ease}
+.hero-cta:hover,.hero-cta:focus-visible{background:#f3dc94!important;color:#1e2520!important}
+@keyframes topp-inn{from{transform:translateY(-100%)}to{transform:translateY(0)}}
+@media (prefers-reduced-motion: reduce){.topp,.topp .site-header,.topp .logo{transition:none}.topp.fast{animation:none}}
+@media (max-width: 1100px){
+.logo{height:64px!important}
+.site-header{display:flex!important;justify-content:space-between!important}
+.nav{gap:8px 22px!important}
+.nav-phone{display:none!important}
+}
+@media (max-width: 900px){
+.site-header{padding:14px 20px!important;display:flex!important;justify-content:center!important}
+.logo{height:52px!important}
+.nav{display:none!important}
+.header-right{display:none!important}
+.nav-toggle{display:inline-flex!important;position:absolute;left:12px;top:50%;transform:translateY(-50%)}
+.topp.apen .nav{display:flex!important;position:absolute;top:100%;left:0;right:auto;width:80vw;box-sizing:border-box;flex-direction:column;align-items:stretch!important;gap:0!important;background:#ffffff;padding:6px 20px 24px;border:0;border-top:1px solid #dde2d6;border-radius:0 0 12px 0;box-shadow:0 14px 28px rgba(14,34,17,.18);max-height:calc(100vh - 80px);overflow-y:auto}.topp.apen .nav .nav-link[href="#tjenester"]{display:none!important}.topp.apen .nav .nav-under-knapp{display:flex!important;justify-content:space-between;align-items:center;width:100%;background:none;border:0;border-bottom:1px solid #e6ebdf;padding:14px 0;font:inherit;font-size:18px;color:#1e2520;cursor:pointer;text-align:left}.nav-under-knapp svg{transition:transform .2s ease}.nav.under-apen .nav-under-knapp svg{transform:rotate(180deg)}.topp.apen .nav.under-apen .nav-under{display:flex!important;flex-direction:column;padding:4px 0 10px 14px;border-bottom:1px solid #e6ebdf}.nav-under a{display:block;padding:9px 0;font-size:16px;font-weight:500;color:#4d5a4f;text-decoration:none}.topp.apen .nav-toggle .ikon-meny{display:none}.topp.apen .nav-toggle .ikon-x{display:block!important}
+.topp.apen .nav .nav-link{display:block!important;color:#1e2520!important;padding:14px 0;border-bottom:1px solid #e6ebdf;font-size:18px;text-align:left}
+.topp.apen .nav .nav-meny-tel{display:inline-flex!important;align-items:center;gap:8px;margin-top:18px;padding:7px 16px;border:2px solid #1f4a22;border-radius:980px;background:transparent;color:#1f4a22!important;font-weight:600;letter-spacing:-.01em;text-decoration:none;justify-content:center;align-self:flex-start;white-space:nowrap;font-size:15px}.topp.apen .nav .nav-meny-tel svg{stroke:#1f4a22;width:16px;height:16px}
+/* Åpen meny følger navbaren: mørk over toppbildet, hvit når navbaren er hvit (.fast) */
+.topp.apen:not(.fast),.topp.apen:not(.fast) .nav{background:#0e2211!important;transition:none}
+.topp.apen .nav{flex-wrap:nowrap!important}
+.topp.apen:not(.fast) .nav{border-top-color:rgba(247,247,242,.2)}
+.topp.apen:not(.fast) .nav .nav-link,.topp.apen:not(.fast) .nav .nav-under-knapp{color:#f7f7f2!important;border-bottom-color:rgba(247,247,242,.18)}
+.topp.apen:not(.fast) .nav .nav-under{border-bottom-color:rgba(247,247,242,.18)!important}
+.topp.apen:not(.fast) .nav .nav-under a{color:#d3e0d1}
+.topp.apen:not(.fast) .nav .nav-meny-tel{background:transparent!important;color:#f7f7f2!important;border-color:#f3dc94}.topp.apen:not(.fast) .nav .nav-meny-tel svg{stroke:#f7f7f2}
+}
+@media (max-width: 760px){
+.nav-link{display:none!important}
+.hero-full{align-items:stretch!important}.hero-text{padding:calc((81px + 0.34 * var(--skjerm,812px)) / 2 - 57px) 20px 76px!important;min-height:var(--skjerm,812px)}.hero-inner{flex:1}.hero-ingress{margin-top:auto!important;border-left:2px solid #f3dc94;padding-left:14px;font-size:16px!important;line-height:1.5!important}.hero-h1,.hero-areas{text-align:center!important}.hero-knapper{margin-top:-4px!important}.hero-cta{padding:8px 18px!important;font-size:15px}.hero-tilbud{display:none!important}.hero-ring{display:inline-flex!important;align-items:center;gap:10px;background:transparent!important;color:#f7f7f2!important;border:2px solid #f3dc94!important;border-radius:980px!important;padding:10.5px 24px!important;font-size:16px!important;font-weight:600;letter-spacing:-.01em}.hero-ring:active{transform:scale(.97)}
+.hero-h1{font-size:40px!important}
+.hero-full{min-height:var(--skjerm,812px)!important}
+.topp.fast .logo{height:44px!important}.topp.fast .site-header{padding-top:10px!important;padding-bottom:10px!important}
+.hero-areas{font-size:min(22px,calc((100vw - 40px) / 20.6))!important;white-space:nowrap!important;-webkit-text-stroke-width:.4px!important;margin:-10px 0 -6px!important}.hero-photo{top:-5%!important;width:100%!important;height:100%!important;transform:scale(-1.3,1.3)!important;transform-origin:50% 0!important;object-position:35% 38%}
+#tjenester,#omrader,#prosjekter{padding-left:20px!important;padding-right:20px!important}
+.kort{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}.kort>article>div{padding:12px 12px 16px!important}.kort>article{min-height:0!important}.kort>article[style*="padding: 28px"]{padding:16px 14px!important}.kort h3{font-size:20px!important;line-height:1.1!important;overflow-wrap:anywhere}.kort p{font-size:13px!important;line-height:1.45!important}.kort svg[width="44"]{width:32px!important;height:32px!important}.kort>article[style*="padding: 28px"]>div{padding:0!important}.kort a[href="#kontakt"]{font-size:14px!important;white-space:nowrap}.kort article>div>a{font-size:14px!important;white-space:nowrap}.kort .kort-knapp{font-size:13px!important;padding:5px 12px!important}#tjenester>div:first-child>p{font-size:17px!important;line-height:1.6!important}
+.steder{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}.steder>a{padding:16px 14px!important;gap:8px!important}.steder svg{width:22px!important;height:22px!important}.steder h3{font-size:20px!important;line-height:1.1!important;overflow-wrap:anywhere}.steder p{font-size:13px!important;line-height:1.45!important}.steder span{font-size:13px!important;padding-top:4px!important}
+#tjenester,#prosjekter{padding-top:64px!important;padding-bottom:64px!important}
+#omrader{padding-top:64px!important}
+#om>div,#kontakt>div{padding:64px 20px!important;gap:40px!important}#om ul{flex-direction:column!important;gap:12px!important}
+#kontakt form{padding:24px!important}
+footer>div{padding-left:20px!important;padding-right:20px!important}
+}
+
+@media (min-width: 761px) and (max-height: 860px){.hero-text{padding:140px 32px 56px!important}}
+@media (max-width: 760px) and (max-height: 740px){.hero-text{padding:calc((81px + 0.34 * var(--skjerm,812px)) / 2 - 57px) 20px 52px!important}}
+</style>
+</head><body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1e2520; background: #ffffff; font-size: 17px; line-height: 1.6">
+
+<header class="topp" style="position: absolute; top: 0; left: 0; right: 0; z-index: 20; background: transparent; border-bottom: 1px solid rgba(247, 247, 242, 0.2)">
+<div class="site-header" style="max-width: 1280px; margin: 0 auto; padding: 18px 32px; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 24px; position: relative">
+<a href="#top" aria-label="Sæther Entreprenør – til forsiden" style="justify-self: start"><img src="img/logo-lys.svg" class="logo logo-lys" alt="Sæther Entreprenør" style="height: 88px; width: auto; display: block"><img src="img/logo-gronn.svg" class="logo logo-mork" alt="" aria-hidden="true" style="height: 88px; width: auto; display: none"></a>
+<nav class="nav" id="hovedmeny" aria-label="Hovedmeny" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 36px; font-weight: 500; font-size: 18px">
+<a class="nav-link" href="#tjenester" style="color: #f7f7f2; text-decoration: none">Tjenester</a>
+<button type="button" class="nav-under-knapp" aria-expanded="false" aria-controls="meny-tjenester" style="display: none">Tjenester<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
+<div class="nav-under" id="meny-tjenester" style="display: none"><a href="#tjenester">Alle tjenester</a><a href="tjenester/broyting.html">Brøyting</a><a href="tjenester/stroing.html">Strøing</a><a href="tjenester/trefelling.html">Trefelling</a><a href="tjenester/skogrydding.html">Skogrydding</a><a href="tjenester/ved.html">Salg av ved</a><a href="tjenester/utleiehenger.html">Utleie av henger</a><a href="tjenester/leiekjoring.html">Leiekjøring</a></div>
+<a class="nav-link" href="#om" style="color: #f7f7f2; text-decoration: none">Om oss</a>
+<a class="nav-link" href="#omrader" style="color: #f7f7f2; text-decoration: none">Områder</a>
+<a class="nav-link" href="#prosjekter" style="color: #f7f7f2; text-decoration: none">Prosjekter</a>
+<a class="nav-link" href="#kontakt" style="color: #f7f7f2; text-decoration: none">Kontakt</a>
+<a class="nav-meny-tel" href="tel:+4746444371" style="display: none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"></path></svg>Ring 464 44 371</a>
+</nav>
+<div class="header-right" style="justify-self: end; display: flex; align-items: center; gap: 22px">
+<a class="nav-phone" href="tel:+4746444371" style="color: #f7f7f2; text-decoration: none; font-weight: 600; display: inline-flex; align-items: center; gap: 10px; white-space: nowrap; padding: 8px 20px; border: 2px solid #f3dc94; border-radius: 980px; letter-spacing: -0.01em"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f7f7f2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"></path></svg>Ring 464 44 371</a>
+</div>
+<button type="button" class="nav-toggle" aria-label="Åpne meny" aria-expanded="false" aria-controls="hovedmeny" style="display: none; width: 44px; height: 44px; align-items: center; justify-content: center; border: 0; border-radius: 6px; background: transparent; color: #f7f7f2; cursor: pointer; padding: 0"><svg class="ikon-meny" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg><svg class="ikon-x" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="display: none"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</div>
+</header>
+
+<section id="top" class="hero-full" style="position: relative; min-height: var(--skjerm, 900px); display: flex; align-items: center; color: #f7f7f2; background: #1f4a22; overflow: hidden">
+<img class="hero-photo" src="img/1ec745ef53ecca5babd4536944ceba35.jpg" alt="Brøyting om natten med traktor – Sæther Entreprenør" style="position: absolute; left: 0; top: 50%; width: 115%; height: auto; min-height: 100%; object-fit: cover; transform: translateY(-41%) scaleX(-1); transform-origin: center">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: rgba(14, 34, 17, 0.62)"></div>
+<div class="hero-text" style="position: relative; width: 100%; max-width: 1280px; margin: 0 auto; padding: 208px 32px 112px; box-sizing: border-box; display: flex; flex-direction: column; gap: 28px">
+<div class="hero-inner" style="max-width: 720px; display: flex; flex-direction: column; gap: 28px">
+
+<h1 class="hero-h1" style="margin: 0; font-size: clamp(48px, 5.6vw, 84px); line-height: .94; font-weight: 800; color: #f7f7f2">SKOG- OG MASKINTJENESTER</h1>
+<p class="hero-areas" style="margin: -6px 0 -4px; font-family: 'Cedarville Cursive', cursive; font-weight: 400; font-size: 30px; line-height: 1.3; letter-spacing: .02em; word-spacing: .08em; white-space: nowrap; -webkit-text-stroke: .6px #f3dc94; text-shadow: 0 1px 10px rgba(14,34,17,.8); letter-spacing: 0; color: #d3e0d1">Enebakk · Follo · Oppegård · Indre Østfold</p><p class="hero-ingress" style="margin: 0; font-size: 22px; line-height: 1.5; max-width: 580px; color: #e3ecdf">Trefelling, skog- og landbrukstjenester i Enebakk, Follo, Oppegård og Indre Østfold. Alt arbeid utføres med sikkerhet i fokus. I Enebakk tilbyr vi også brøyting og strøing. Ta kontakt for et uforpliktende tilbud.</p>
+<div class="hero-knapper" style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px">
+<a href="tel:+4746444371" class="hero-cta hero-ring" aria-label="Ring oss på 464 44 371" style="background: transparent; color: #f7f7f2; text-decoration: none; padding: 12px 28px; border: 2px solid #f3dc94; border-radius: 980px; font-weight: 600; letter-spacing: -0.01em; display: inline-flex; align-items: center; gap: 10px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f7f7f2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"></path></svg>Ring 464 44 371</a>
+</div>
+</div>
+</div>
+</section>
+
+<section id="tjenester" style="max-width: 1280px; margin: 0 auto; padding: 112px 32px 96px; box-sizing: border-box">
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 20px; margin-bottom: 48px">
+<div>
+<h2 style="margin: 0; font-size: clamp(44px, 5vw, 68px); line-height: 1.04; font-weight: 800; color: #1f4a22">Tjenestene våre</h2>
+</div>
+<p style="margin: 0; max-width: 640px; font-size: 19px; line-height: 1.55; color: #4d5a4f">Vi tilbyr tjenester innen trefelling, skogrydding, leiekjøring, ved og utleie av tilhenger i Enebakk, Follo, Oppegård og Indre Østfold. I Enebakk tilbyr vi også brøyting og strøing.</p>
+</div>
+<div class="kort" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 24px">
+
+<article style="background: #ffffff; border: 1px solid #e3e8dc; border-radius: 10px; overflow: hidden; display: flex; flex-direction: column">
+<figure style="margin: 0; overflow: hidden"><img src="img/393f737b626ed7b9a55ce2dd98b370fe.jpg" alt="Traktor med brøyteskjær brøyter vei i snøvær – Sæther Entreprenør" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; transform: scale(1.22); transform-origin: 50% 55%"></figure>
+<div style="padding: 22px 22px 26px; flex: 1; display: flex; flex-direction: column"><h3 style="margin: 0 0 6px; font-size: 28px; font-weight: 700; color: #1f4a22"><a href="tjenester/broyting.html" style="color: #1f4a22; text-decoration: none">Brøyting</a></h3><p style="margin: 0 0 18px; font-size: 15px; color: #4d5a4f">Brøyting av innkjørsler, gårdsplasser og private veier i Enebakk.</p><a href="tjenester/broyting.html" class="kort-knapp" style="margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; justify-content: center; padding: 6px 16px; border: 1px solid #1f4a22; border-radius: 6px; font-size: 15px; font-weight: 400; letter-spacing: -0.01em; text-decoration: none; color: #1f4a22">Les mer</a></div>
+</article>
+
+<article style="background: #ffffff; border: 1px solid #e3e8dc; border-radius: 10px; overflow: hidden; display: flex; flex-direction: column">
+<figure style="margin: 0; overflow: hidden"><img src="img/1ec745ef53ecca5babd4536944ceba35.jpg" alt="Traktor med strøkasse på snødekt vei i Enebakk" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; transform: scale(1.2); transform-origin: 50% 0%"></figure>
+<div style="padding: 22px 22px 26px; flex: 1; display: flex; flex-direction: column"><h3 style="margin: 0 0 6px; font-size: 28px; font-weight: 700; color: #1f4a22"><a href="tjenester/stroing.html" style="color: #1f4a22; text-decoration: none">Strøing</a></h3><p style="margin: 0 0 18px; font-size: 15px; color: #4d5a4f">Strøing av innkjørsler, gårdsplasser og private veier i Enebakk.</p><a href="tjenester/stroing.html" class="kort-knapp" style="margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; justify-content: center; padding: 6px 16px; border: 1px solid #1f4a22; border-radius: 6px; font-size: 15px; font-weight: 400; letter-spacing: -0.01em; text-decoration: none; color: #1f4a22">Les mer</a></div>
+</article>
+
+<article style="background: #ffffff; border: 1px solid #e3e8dc; border-radius: 10px; overflow: hidden; display: flex; flex-direction: column">
+<img src="img/de3efc66393818d0f24d2a740dc03acb.jpg" alt="Trefelling av furu med klatreutstyr" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 72%; display: block">
+<div style="padding: 22px 22px 26px; flex: 1; display: flex; flex-direction: column"><h3 style="margin: 0 0 6px; font-size: 28px; font-weight: 700; color: #1f4a22"><a href="tjenester/trefelling.html" style="color: #1f4a22; text-decoration: none">Trefelling</a></h3><p style="margin: 0 0 18px; font-size: 15px; color: #4d5a4f">Sikker og effektiv felling av trær, også på steder med krevende forhold.</p><a href="tjenester/trefelling.html" class="kort-knapp" style="margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; justify-content: center; padding: 6px 16px; border: 1px solid #1f4a22; border-radius: 6px; font-size: 15px; font-weight: 400; letter-spacing: -0.01em; text-decoration: none; color: #1f4a22">Les mer</a></div>
+</article>
+
+<article style="background: #ffffff; border: 1px solid #e3e8dc; border-radius: 10px; overflow: hidden; display: flex; flex-direction: column">
+<img src="img/bd97741ec58008ff0d925888053f0992.jpg" alt="Skogrydding – tømmer stablet langs skogsvei sett fra drone" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
+<div style="padding: 22px 22px 26px; flex: 1; display: flex; flex-direction: column"><h3 style="margin: 0 0 6px; font-size: 28px; font-weight: 700; color: #1f4a22"><a href="tjenester/skogrydding.html" style="color: #1f4a22; text-decoration: none">Skogrydding</a></h3><p style="margin: 0 0 18px; font-size: 15px; color: #4d5a4f">Rydding av skog, kratt og gjengrodde områder.</p><a href="tjenester/skogrydding.html" class="kort-knapp" style="margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; justify-content: center; padding: 6px 16px; border: 1px solid #1f4a22; border-radius: 6px; font-size: 15px; font-weight: 400; letter-spacing: -0.01em; text-decoration: none; color: #1f4a22">Les mer</a></div>
+</article>
+
+<article style="background: #ffffff; border: 1px solid #e3e8dc; border-radius: 10px; overflow: hidden; display: flex; flex-direction: column">
+<img src="img/61b729bfd31dfd6ec66b2c4e9e640b2c.jpg" alt="Ved til salgs i storsekk under presenning" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
+<div style="padding: 22px 22px 26px; flex: 1; display: flex; flex-direction: column"><h3 style="margin: 0 0 6px; font-size: 28px; font-weight: 700; color: #1f4a22"><a href="tjenester/ved.html" style="color: #1f4a22; text-decoration: none">Salg av ved</a></h3><p style="margin: 0 0 18px; font-size: 15px; color: #4d5a4f">Vi selger ved i storsekk med mulighet for henting eller levering hjem til deg.</p><a href="tjenester/ved.html" class="kort-knapp" style="margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; justify-content: center; padding: 6px 16px; border: 1px solid #1f4a22; border-radius: 6px; font-size: 15px; font-weight: 400; letter-spacing: -0.01em; text-decoration: none; color: #1f4a22">Les mer</a></div>
+</article>
+
+<article style="background: #ffffff; border: 1px solid #e3e8dc; border-radius: 10px; overflow: hidden; display: flex; flex-direction: column">
+<img src="img/263c8aac6f5cdc23afbf820c9a1ae60e.jpg" alt="Maskinhenger til utleie" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
+<div style="padding: 22px 22px 26px; flex: 1; display: flex; flex-direction: column"><h3 style="margin: 0 0 6px; font-size: 28px; font-weight: 700; color: #1f4a22"><a href="tjenester/utleiehenger.html" style="color: #1f4a22; text-decoration: none">Utleie av henger</a></h3><p style="margin: 0 0 18px; font-size: 15px; color: #4d5a4f">Lei tilhenger hos oss når du trenger å frakte materialer, utstyr eller annet gods.</p><a href="tjenester/utleiehenger.html" class="kort-knapp" style="margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; justify-content: center; padding: 6px 16px; border: 1px solid #1f4a22; border-radius: 6px; font-size: 15px; font-weight: 400; letter-spacing: -0.01em; text-decoration: none; color: #1f4a22">Les mer</a></div>
+</article>
+
+<article style="background: #ffffff; border: 1px solid #e3e8dc; border-radius: 10px; overflow: hidden; display: flex; flex-direction: column">
+<figure style="margin: 0; aspect-ratio: 4 / 3; background: #ffffff; display: flex; align-items: center; justify-content: center"><svg class="ikon-traktor" viewBox="0 0 124 60" role="img" aria-label="Traktor med henger" style="display: block; width: 72%; height: auto"><g fill="#1f4a22"><rect x="2" y="24" width="54" height="11" rx="1.5"/><rect x="51" y="8" width="5" height="18" rx="1"/><rect x="2" y="20" width="4" height="5" rx="1"/><rect x="12" y="37" width="38" height="3" rx="1"/><rect x="12" y="41.5" width="38" height="2" rx="1"/><rect x="55" y="30" width="13" height="3" rx="1"/><path fill-rule="evenodd" d="M70 36V7h22l4 17v12zM74 11v13h18l-3.2-13z"/><rect x="84" y="23" width="34" height="14" rx="2.5"/><rect x="104" y="12" width="3" height="12" rx="1"/></g><g fill="#ffffff"><rect x="18" y="27" width="2.5" height="5" rx="1"/><rect x="31" y="27" width="2.5" height="5" rx="1"/><rect x="44" y="27" width="2.5" height="5" rx="1"/></g><g fill="#1f4a22" stroke="#ffffff" stroke-width="2"><circle cx="16" cy="47" r="8"/><circle cx="46" cy="47" r="8"/><circle cx="108" cy="47" r="9.5"/><circle cx="78" cy="42" r="15.5"/></g><g fill="#ffffff"><circle cx="16" cy="47" r="3"/><circle cx="46" cy="47" r="3"/><circle cx="108" cy="47" r="3.8"/><circle cx="78" cy="42" r="9"/></g><g fill="#1f4a22"><circle cx="78" cy="42" r="6.5"/><circle cx="78" cy="42" r="2" fill="#ffffff"/><circle cx="108" cy="47" r="1.5"/></g></svg></figure>
+<div style="padding: 22px 22px 26px; flex: 1; display: flex; flex-direction: column"><h3 style="margin: 0 0 6px; font-size: 28px; font-weight: 700; color: #1f4a22"><a href="tjenester/leiekjoring.html" style="color: #1f4a22; text-decoration: none">Leiekjøring</a></h3><p style="margin: 0 0 18px; font-size: 15px; color: #4d5a4f">Vi tilbyr traktor og henger med fører til ulike oppdrag for privatpersoner, landbruk og bedrifter.</p><a href="tjenester/leiekjoring.html" class="kort-knapp" style="margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; justify-content: center; padding: 6px 16px; border: 1px solid #1f4a22; border-radius: 6px; font-size: 15px; font-weight: 400; letter-spacing: -0.01em; text-decoration: none; color: #1f4a22">Les mer</a></div>
+</article>
+
+<article style="background: #e6ebdf; border-radius: 10px; display: flex; flex-direction: column; justify-content: space-between; padding: 28px 24px; min-height: 320px; box-sizing: border-box">
+<h3 style="margin: 0; font-size: 34px; line-height: 1; font-weight: 800; color: #1f4a22">Usikker på om vi kan hjelpe deg?</h3>
+<div><p style="margin: 0 0 18px; font-size: 15px; color: #4d5a4f">Fortell oss hva du trenger hjelp med, så ser vi på mulighetene sammen.</p>
+<a href="#kontakt" style="display: inline-flex; align-items: center; gap: 8px; font-weight: 600; color: #1f4a22">Ta kontakt <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div>
+</article>
+
+</div>
+</section>
+
+<section id="om" style="background: #e6ebdf">
+<div style="max-width: 1280px; margin: 0 auto; padding: 104px 32px; display: flex; flex-wrap: wrap; gap: 64px; align-items: center; box-sizing: border-box">
+<img src="img/1db011add9a819535c2a1603e364fb0b.jpg" alt="Portrett av daglig leder i skogen" style="flex: 0 1 440px; min-width: 0; width: 100%; max-width: 440px; aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 30%; border-radius: 50%">
+<div style="flex: 1 1 460px; min-width: 0">
+<h2 style="margin: 0 0 24px; font-size: clamp(44px, 5vw, 68px); line-height: 1.04; font-weight: 800; color: #1f4a22">Om oss</h2>
+<p style="margin: 0 0 18px; font-size: 18px; color: #2f3a31">Sæther Entreprenør ble etablert av Erlend Sæther i 2018 og har siden opparbeidet seg bred erfaring innen en rekke entreprenørtjenester. Med en bachelorgrad i skogfag og lang praktisk erfaring innen skogdrift, trefelling og maskin- og traktorkjøring har Erlend et solid faglig grunnlag for å utføre både små og store oppdrag. Med på laget har Erlend flere dyktige folk som bidrar ved behov. Avhengig av oppdragets art og omfang setter vi sammen et lag med riktig kompetanse og erfaring.</p>
+<p style="margin: 0 0 32px; font-size: 18px; color: #2f3a31">Sikkerhet er alltid vår førsteprioritet. For å ivareta både oss selv, våre kunder og omgivelsene legger vi stor vekt på grundig planlegging, risikovurdering og bruk av riktig utstyr. Vi har nødvendige forsikringer på plass, slik at du som kunde kan føle deg trygg når du velger oss.</p>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 14px 36px; font-weight: 500">
+<li style="display: flex; gap: 10px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2d6a2e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 6"></path></svg>Utdannet innen skogfag</li>
+<li style="display: flex; gap: 10px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2d6a2e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 6"></path></svg>Bred erfaring</li>
+<li style="display: flex; gap: 10px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2d6a2e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 6"></path></svg>Fokus på sikkerhet</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="omrader" style="max-width: 1280px; margin: 0 auto; padding: 104px 32px 0; box-sizing: border-box">
+<p style="margin: 0 0 10px; font-weight: 600; font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: #2d6a2e">Områder vi dekker</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 40px">
+<h2 style="margin: 0; font-size: clamp(44px, 5vw, 68px); line-height: 1.04; font-weight: 800; color: #1f4a22">Enebakk, Follo, Oppegård og Indre Østfold</h2>
+<p style="margin: 0; max-width: 420px; color: #4d5a4f">Vi har base i Enebakk og tar oppdrag i nabokommunene. Usikker på om vi kommer til deg? Ring oss.</p>
+</div>
+<div class="steder" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px">
+<a href="omrader/enebakk.html" style="background: #ffffff; border: 1px solid #e3e8dc; border-radius: 10px; padding: 28px 24px; text-decoration: none; color: #1e2520; display: flex; flex-direction: column; gap: 10px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2d6a2e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+<h3 style="margin: 0; font-size: 30px; font-weight: 700; color: #1f4a22">Enebakk</h3>
+<p style="margin: 0; font-size: 15px; color: #4d5a4f">Kirkebygda, Ytre Enebakk, Flateby og resten av kommunen. Her tilbyr vi også brøyting og strøing.</p>
+<span style="margin-top: auto; padding-top: 8px; font-weight: 600; font-size: 15px; color: #2d6a2e">Tjenester i Enebakk →</span>
+</a>
+<a href="omrader/follo.html" style="background: #ffffff; border: 1px solid #e3e8dc; border-radius: 10px; padding: 28px 24px; text-decoration: none; color: #1e2520; display: flex; flex-direction: column; gap: 10px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2d6a2e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+<h3 style="margin: 0; font-size: 30px; font-weight: 700; color: #1f4a22">Follo</h3>
+<p style="margin: 0; font-size: 15px; color: #4d5a4f">Nordre Follo, Ås, Vestby, Frogn og Nesodden.</p>
+<span style="margin-top: auto; padding-top: 8px; font-weight: 600; font-size: 15px; color: #2d6a2e">Tjenester i Follo →</span>
+</a>
+<a href="omrader/oppegard.html" style="background: #ffffff; border: 1px solid #e3e8dc; border-radius: 10px; padding: 28px 24px; text-decoration: none; color: #1e2520; display: flex; flex-direction: column; gap: 10px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2d6a2e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+<h3 style="margin: 0; font-size: 30px; font-weight: 700; color: #1f4a22">Oppegård</h3>
+<p style="margin: 0; font-size: 15px; color: #4d5a4f">Kolbotn, Oppegård, Sofiemyr, Greverud og Svartskog.</p>
+<span style="margin-top: auto; padding-top: 8px; font-weight: 600; font-size: 15px; color: #2d6a2e">Tjenester i Oppegård →</span>
+</a>
+<a href="omrader/indre-ostfold.html" style="background: #ffffff; border: 1px solid #e3e8dc; border-radius: 10px; padding: 28px 24px; text-decoration: none; color: #1e2520; display: flex; flex-direction: column; gap: 10px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2d6a2e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+<h3 style="margin: 0; font-size: 30px; font-weight: 700; color: #1f4a22">Indre Østfold</h3>
+<p style="margin: 0; font-size: 15px; color: #4d5a4f">Spydeberg, Askim, Hobøl, Trøgstad og Mysen.</p>
+<span style="margin-top: auto; padding-top: 8px; font-weight: 600; font-size: 15px; color: #2d6a2e">Tjenester i Indre Østfold →</span>
+</a>
+</div>
+</section>
+
+<section id="prosjekter" style="max-width: 1280px; margin: 0 auto; padding: 104px 32px; box-sizing: border-box">
+<p style="margin: 0 0 10px; font-weight: 600; font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: #2d6a2e">Portefølje</p>
+<h2 style="margin: 0 0 40px; font-size: clamp(44px, 5vw, 68px); line-height: 1.04; font-weight: 800; color: #1f4a22">Fra oppdragene</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<figure style="margin: 0; flex: 2 1 560px; position: relative; border-radius: 10px; overflow: hidden; min-height: 420px"><img src="img/bd97741ec58008ff0d925888053f0992.jpg" alt="Hogstfelt og tømmerlunner fra drone" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"><figcaption style="position: absolute; left: 16px; bottom: 16px; background: #f7f7f2; color: #1e2520; padding: 6px 12px; border-radius: 4px; font-size: 14px; font-weight: 600">Skogsdrift</figcaption></figure>
+<figure style="margin: 0; flex: 1 1 280px; position: relative; border-radius: 10px; overflow: hidden; min-height: 420px"><img src="img/1ec745ef53ecca5babd4536944ceba35.jpg" alt="Brøyting om natten" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"><figcaption style="position: absolute; left: 16px; bottom: 16px; background: #f7f7f2; color: #1e2520; padding: 6px 12px; border-radius: 4px; font-size: 14px; font-weight: 600">Brøyting</figcaption></figure>
+</div>
+</section>
+
+
+<section id="kontakt" style="background: #16331a; color: #f7f7f2">
+<div style="max-width: 1280px; margin: 0 auto; padding: 104px 32px; display: flex; flex-wrap: wrap; gap: 64px; box-sizing: border-box">
+<div style="flex: 1 1 380px; min-width: 0">
+<h2 style="margin: 0 0 24px; font-size: clamp(44px, 5vw, 68px); line-height: 1.04; font-weight: 800; color: #f7f7f2">Kontakt oss</h2>
+<p style="margin: 0 0 32px; color: #e3ecdf; max-width: 420px">Ta gjerne kontakt på telefon, e-post eller via kontaktskjemaet, så tar vi kontakt så snart vi kan.</p>
+<div style="display: flex; flex-direction: column; gap: 18px; font-size: 18px">
+<a href="tel:+4746444371" style="color: #f7f7f2; text-decoration: none; display: flex; gap: 14px; align-items: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f3dc94" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"></path></svg>+47 464 44 371</a>
+<a href="mailto:saetherentreprenor@gmail.com" style="color: #f7f7f2; text-decoration: none; display: flex; gap: 14px; align-items: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f3dc94" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="M22 6l-10 7L2 6"></path></svg>saetherentreprenor@gmail.com</a>
+<div style="display: flex; gap: 14px; align-items: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f3dc94" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>1912 Enebakk</div>
+</div>
+</div>
+<div class="skjema-kol" style="flex: 1 1 460px; min-width: 0">
+<form style="background: #f7f7f2; color: #1e2520; border-radius: 12px; padding: 36px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px; box-sizing: border-box">
+<div style="grid-column: 1 / -1; text-align: center"><h3 style="margin: 0; font-size: clamp(24px, 2.2vw, 30px); line-height: 1.1; font-weight: 700; color: #1f4a22">Kontaktskjema</h3></div>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Navn<input type="text" placeholder="Ola Nordmann" style="font: inherit; font-weight: 400; font-size: 16px; padding: 13px 14px; border: 1px solid #b5bfae; border-radius: 6px; background: #ffffff"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Telefon<input type="tel" placeholder="Telefonnummer" style="font: inherit; font-weight: 400; font-size: 16px; padding: 13px 14px; border: 1px solid #b5bfae; border-radius: 6px; background: #ffffff"></label>
+<label style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Tjeneste<select style="font: inherit; font-weight: 400; font-size: 16px; padding: 13px 14px; border: 1px solid #b5bfae; border-radius: 6px; background: #ffffff"><option>Brøyting</option><option>Strøing</option><option>Trefelling</option><option>Skogrydding</option><option>Salg av ved</option><option>Utleie av henger</option><option>Leiekjøring</option><option>Annet</option></select></label>
+<label style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Melding<textarea rows="4" placeholder="Hva trenger du hjelp med?" style="font: inherit; font-weight: 400; font-size: 16px; padding: 13px 14px; border: 1px solid #b5bfae; border-radius: 6px; background: #ffffff; resize: vertical"></textarea></label>
+<button type="button" style="grid-column: 1 / -1; font: inherit; font-weight: 600; background: #1f4a22; color: #ffffff; border: 0; border-radius: 6px; padding: 16px; cursor: pointer">Send forespørsel</button>
+</form>
+</div>
+</div>
+</section>
+
+<footer style="background: #ffffff; color: #4d5a4f; font-size: 14px; border-top: 1px solid #dde2d6">
+<div style="max-width: 1280px; margin: 0 auto; padding: 40px 32px 0; display: flex; flex-wrap: wrap; gap: 12px 28px">
+<span style="color: #1e2520; font-weight: 600">Vi dekker:</span>
+<a href="omrader/enebakk.html" style="color: #1f4a22">Enebakk</a>
+<a href="omrader/follo.html" style="color: #1f4a22">Follo</a>
+<a href="omrader/oppegard.html" style="color: #1f4a22">Oppegård</a>
+<a href="omrader/indre-ostfold.html" style="color: #1f4a22">Indre Østfold</a>
+</div>
+<div style="max-width: 1280px; margin: 0 auto; padding: 40px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px">
+<img src="img/logo-gronn.svg" alt="Sæther Entreprenør" style="height: 64px; width: auto">
+<a href="https://www.facebook.com/profile.php?id=61580274023561" style="color: #1f4a22; display: inline-flex; gap: 10px; align-items: center; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>Følg oss på Facebook</a>
+<p style="margin: 0">© 2026 Sæther Entreprenør · 1912 Enebakk · +47 464 44 371 · Org.nr. [ORG.NR.]</p>
+</div>
+</footer>
+
+</div>
+<script>{
+const f=document.querySelector('form');if(f)f.addEventListener('submit',e=>{e.preventDefault();const b=f.querySelector('button');if(b)b.textContent='Forhåndsvisning – skjemaet sendes ikke';});
+}</script>
+<script src="js/side.js"></script></body></html>
