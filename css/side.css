@@ -73,6 +73,10 @@ img{max-width:100%}
 .hakeliste svg{flex:none;margin-top:3px}
 
 
+.spes{margin:0 0 28px;padding-left:22px;font-size:18px;color:#2f3a31}
+.spes li{margin-bottom:6px}
+@media (max-width:760px){.spes{font-size:17px}}
+
 /* Områder og steder */
 .omrader-blokk{max-width:1280px;margin:0 auto;padding:0 32px 96px;box-sizing:border-box}
 .merknad{margin:0 0 28px;color:var(--graa);max-width:620px}
@@ -87,7 +91,7 @@ a.brikke:hover{border-color:var(--gronn2);background:#fbfcf8}
 .faq>div:first-child{flex:1 1 300px}
 .faq-liste{flex:2 1 560px;min-width:0;border-bottom:1px solid var(--linje)}
 .faq details{border-top:1px solid var(--linje);padding:22px 0}
-.faq summary{cursor:pointer;font-weight:600;font-size:19px;color:var(--gronn)}
+.faq summary{cursor:pointer;font-weight:600;font-size:17px;color:var(--gronn)}
 .faq details p{margin:12px 0 0;color:#2f3a31;max-width:760px}
 
 /* Tjenestekort */
