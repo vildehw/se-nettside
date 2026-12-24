@@ -59,7 +59,7 @@ img{max-width:100%}
 .eyebrow-lys{color:var(--gul)}
 .eyebrow-gul{color:var(--gul)}
 .banner h1{margin:0 0 20px;font-size:clamp(44px,5vw,76px);line-height:.98;font-weight:800;color:var(--krem)}
-.banner-ingress{margin:0 0 32px;font-size:20px;line-height:1.55;max-width:560px;color:#e3ecdf}
+.banner-ingress{margin:0;font-size:20px;line-height:1.55;max-width:560px;color:#e3ecdf}
 .banner-bilde{flex:1 1 380px;min-width:0;width:100%;max-width:560px;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block}
 
 /* Innhold */
@@ -71,30 +71,7 @@ img{max-width:100%}
 .hakeliste{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px 24px;font-weight:500}
 .hakeliste li{display:flex;gap:10px;align-items:flex-start}
 .hakeliste svg{flex:none;margin-top:3px}
-.bestill{flex:1 1 300px;min-width:0;background:#fff;border:1px solid #e3e8dc;border-radius:12px;padding:32px 28px;box-sizing:border-box;display:flex;flex-direction:column;gap:14px;position:sticky;top:110px}
-.bestill h2{margin:0;font-size:32px;line-height:1.05;font-weight:800;color:var(--gronn)}
-.bestill p{margin:0;color:var(--graa);font-size:15px}
-.bestill .eyebrow{margin:0}
-.bestill .knapp-ring{align-self:flex-start;margin-top:6px;padding:9px 22px}
-.bestill-lenke{font-weight:600;font-size:15px;overflow-wrap:anywhere}
-.bestill-sikker{display:flex;gap:8px;align-items:flex-start;border-top:1px solid var(--lys);padding-top:14px;margin-top:4px!important;color:var(--tekst)!important;font-weight:500}
-.bestill-sikker svg{flex:none;margin-top:1px}
 
-/* Dette kan vi hjelpe med + Slik foregår det */
-.fsteg h2{margin:0;font-size:clamp(38px,4.2vw,56px);line-height:1.04;font-weight:800;color:var(--gronn)}
-.fhjelp{background:var(--mork);color:var(--krem)}
-.fhjelp-inner{max-width:1280px;margin:0 auto;padding:96px 32px;box-sizing:border-box}
-.fhjelp h2{margin:0 0 36px;font-size:clamp(38px,4.2vw,56px);line-height:1.04;font-weight:800;color:var(--krem)}
-.fhjelp ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
-.fhjelp li{display:flex;gap:14px;align-items:center;padding:20px 22px;border:1px solid rgba(247,247,242,.18);border-radius:12px;font-size:17px;font-weight:500}
-.fhjelp li span{flex:none;width:36px;height:36px;border-radius:50%;background:var(--gul);display:flex;align-items:center;justify-content:center}
-.fhjelp li svg{stroke:var(--mork);width:18px;height:18px}
-.fsteg{max-width:1280px;margin:0 auto;padding:104px 32px 96px;box-sizing:border-box}
-.fsteg ol{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
-.fsteg li{border-top:2px solid var(--gronn);padding-top:22px}
-.steg-nr{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:56px;line-height:1;color:#cfd9c9}
-.fsteg h3{margin:12px 0 8px;font-size:28px;font-weight:700;color:var(--gronn)}
-.fsteg p{margin:0;color:var(--graa)}
 
 /* Områder og steder */
 .omrader-blokk{max-width:1280px;margin:0 auto;padding:0 32px 96px;box-sizing:border-box}
@@ -188,17 +165,14 @@ a.brikke:hover{border-color:var(--gronn2);background:#fbfcf8}
 .banner-inner{padding:112px 20px 48px;gap:28px}
 .banner-tekst{flex-basis:100%}
 .banner h1{font-size:40px;margin-bottom:14px}
-.banner-ingress{font-size:17px;margin-bottom:24px}
+.banner-ingress{font-size:17px}
 .smuler{margin-bottom:16px;font-size:13px}
 .knapp{padding:11px 18px;font-size:15px}
 .knapp-ring{padding:10.5px 24px;font-size:16px}
 .banner-bilde{flex-basis:100%;max-width:none;aspect-ratio:16/10}
 .innhold{padding:56px 20px;gap:36px}
 .innhold-tekst p{font-size:17px}
-.bestill{position:static;padding:24px 20px}
 .omrader-blokk{padding:0 20px 56px}
-.fhjelp-inner{padding:64px 20px}.fhjelp ul{grid-template-columns:1fr;gap:10px}.fhjelp li{padding:16px;font-size:16px}
-.fsteg{padding:64px 20px 56px}.fsteg ol{grid-template-columns:1fr;gap:28px;margin-top:28px}
 .faq{padding:56px 20px;gap:24px}
 .relatert{padding:56px 20px}
 .kort-rutenett{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
