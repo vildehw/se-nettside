@@ -1,7 +1,7 @@
 /* Felles stil for undersidene – samme farger og skrift som forsiden */
 :root{--skjerm:100vh;--gronn:#1f4a22;--gronn2:#2d6a2e;--mork:#16331a;--krem:#f7f7f2;--lys:#e6ebdf;--tekst:#1e2520;--graa:#4d5a4f;--gul:#f3dc94;--linje:#cfd6c8}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{margin:0;background:#fff}
+body{margin:0;background:var(--mork)}
 .side{font-family:Inter,system-ui,sans-serif;color:var(--tekst);background:#fff;font-size:17px;line-height:1.6}
 a{color:var(--gronn2)}a:hover{color:var(--gronn)}
 h1,h2,h3{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.01em}
